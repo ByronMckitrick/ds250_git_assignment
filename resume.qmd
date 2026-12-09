@@ -1,89 +1,63 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Byron Mckitrick's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Byron Mckitrick
+Computer Science Student, Aspiring Software Engineer.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:byron.mckitrick@example.com">byron.mckitrick@example.com</a>
+| <a href="https://github.com/ByronMckitrick">GitHub</a>
+| <a href="https://www.linkedin.com/in/byron-mckitrick">LinkedIn</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Studying Computer Science and building full-stack web apps, backend services, and data-driven tools.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
+Software development, data structures and algorithms, web development, and databases.
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Distributed systems, machine learning, cybersecurity, and developer tooling.
+
+### Technical skills
+
+- **Languages:** Python, Java, C#, JavaScript/TypeScript, SQL
+- **Frameworks:** React, Node.js, Express, Flask, .NET
+- **Tools:** Git & GitHub, Linux, Docker, VS Code, PostgreSQL, Quarto
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`2023 - present`
+__Brigham Young University–Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- B.S. in Computer Science (expected 2028)
+- Relevant coursework: Data Structures, Algorithms, Object-Oriented Programming, Operating Systems, Computer Systems, Database Design, Web Development, Software Engineering, Data Science Programming (DS 250)
 
 
+## Projects
 
-## Awards
+`2025`
+__Task Tracker Web App__ — Full-stack app built with React, Node.js, and PostgreSQL with user authentication and a REST API.
 
-`2012`
-President, *Royal Society*, London, UK
+`2025`
+__Custom Unix Shell__ — Wrote a command-line shell in C supporting pipes, I/O redirection, and background processes.
 
-Associate, *French Academy of Science*, Paris, France
+`2025`
+__Pathfinding Visualizer__ — Interactive visualizer for Dijkstra's, A*, and BFS algorithms built in TypeScript.
 
+`2025`
+__Home Year-Built Classifier__ — Trained a gradient boosting model in Python to predict whether a home was built before 1980 with over 90% accuracy.
 
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+More projects are on my [GitHub](https://github.com/ByronMckitrick).
 
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
